@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.bun-cache/
+*.tsbuildinfo
+*.tsbuildinfo.*
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+audits/
+.space-build/
+.space-build-*/
+.harness/

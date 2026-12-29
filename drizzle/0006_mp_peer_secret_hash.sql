@@ -1,0 +1,1 @@
+ALTER TABLE mp_peers ADD COLUMN secret_hash TEXT NOT NULL DEFAULT '';
